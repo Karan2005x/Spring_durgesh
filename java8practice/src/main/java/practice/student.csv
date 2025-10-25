@@ -1,0 +1,51 @@
+stu_id,Name,age,address,isEligible
+1,Alice,24,San Jose,false
+2,Bob,22,Philadelphia,true
+3,Charlie,20,Columbus,false
+4,Diana,19,Chicago,true
+5,Ethan,22,San Antonio,false
+6,Fiona,25,Los Angeles,true
+7,George,20,Dallas,false
+8,Hannah,19,Jacksonville,true
+9,Ian,21,Charlotte,false
+10,Julia,23,Seattle,true
+11,Kevin,25,Austin,false
+12,Laura,19,Houston,true
+13,Michael,24,Fort Worth,false
+14,Nina,20,Washington,true
+15,Oscar,21,Phoenix,false
+16,Paula,23,San Francisco,true
+17,Quentin,18,New York,false
+18,Rachel,20,Indianapolis,true
+19,Steve,24,San Diego,false
+20,Tina,21,Denver,true
+21,Uma,23,San Antonio,false
+22,Victor,19,Dallas,true
+23,Wendy,24,San Jose,false
+24,Xander,18,Columbus,true
+25,Yara,20,Houston,false
+26,Zach,21,Chicago,true
+27,Amber,19,Philadelphia,false
+28,Brian,22,Austin,true
+29,Clara,20,San Francisco,false
+30,David,23,San Diego,true
+31,Eva,19,Seattle,false
+32,Frank,21,Fort Worth,true
+33,Grace,24,Charlotte,false
+34,Harry,20,Los Angeles,true
+35,Isla,23,New York,false
+36,Jack,22,Denver,true
+37,Karen,18,Phoenix,false
+38,Leo,25,Indianapolis,true
+39,Mona,20,Washington,false
+40,Nathan,21,San Jose,true
+41,Olivia,23,Columbus,false
+42,Peter,19,San Antonio,true
+43,Queen,22,Dallas,false
+44,Ron,20,Chicago,true
+45,Sophia,25,San Francisco,false
+46,Tom,18,Houston,true
+47,Ursula,21,Philadelphia,false
+48,Vince,19,San Diego,true
+49,Will,51,Jacksonville,false
+50,Zoe,20,Los Angeles,true

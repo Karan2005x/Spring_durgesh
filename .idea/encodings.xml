@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/com.spring.jdbc/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/com.spring.jdbc/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/com.spring.orm/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/com.spring.orm/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/countryFetch/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springcore/springcoredurgesh/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springcore/springcoredurgesh/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springcore/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springcore/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springdurgesh/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/springdurgesh/src/main/resources" charset="UTF-8" />
+  </component>
+</project>

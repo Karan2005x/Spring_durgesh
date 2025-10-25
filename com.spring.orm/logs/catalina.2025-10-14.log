@@ -1,0 +1,51 @@
+14-Oct-2025 09:42:17.985 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.110
+14-Oct-2025 09:42:17.994 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Oct 1 2025 08:36:05 UTC
+14-Oct-2025 09:42:17.995 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.110.0
+14-Oct-2025 09:42:17.995 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Linux
+14-Oct-2025 09:42:17.995 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            6.14.0-33-generic
+14-Oct-2025 09:42:17.995 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+14-Oct-2025 09:42:17.996 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /home/karan/.jdks/semeru-23.0.2
+14-Oct-2025 09:42:17.996 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           23.0.2+7
+14-Oct-2025 09:42:17.996 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse OpenJ9
+14-Oct-2025 09:42:17.997 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /home/karan/IdeaProjects/youtube/com.spring.orm
+14-Oct-2025 09:42:17.997 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /home/karan/apache-tomcat-9.0.110
+14-Oct-2025 09:42:18.017 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Xoptionsfile=/home/karan/.jdks/semeru-23.0.2/lib/options.default
+14-Oct-2025 09:42:18.018 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Xlockword:mode=default,noLockword=java/lang/String,noLockword=java/util/MapEntry,noLockword=java/util/HashMap$Entry,noLockword=org/apache/harmony/luni/util/ModifiedMap$Entry,noLockword=java/util/Hashtable$Entry,noLockword=java/lang/invoke/MethodType,noLockword=java/lang/invoke/MethodHandle,noLockword=java/lang/invoke/CollectHandle,noLockword=java/lang/invoke/ConstructorHandle,noLockword=java/lang/invoke/ConvertHandle,noLockword=java/lang/invoke/ArgumentConversionHandle,noLockword=java/lang/invoke/AsTypeHandle,noLockword=java/lang/invoke/ExplicitCastHandle,noLockword=java/lang/invoke/FilterReturnHandle,noLockword=java/lang/invoke/DirectHandle,noLockword=java/lang/invoke/ReceiverBoundHandle,noLockword=java/lang/invoke/DynamicInvokerHandle,noLockword=java/lang/invoke/FieldHandle,noLockword=java/lang/invoke/FieldGetterHandle,noLockword=java/lang/invoke/FieldSetterHandle,noLockword=java/lang/invoke/StaticFieldGetterHandle,noLockword=java/lang/invoke/StaticFieldSetterHandle,noLockword=java/lang/invoke/IndirectHandle,noLockword=java/lang/invoke/InterfaceHandle,noLockword=java/lang/invoke/VirtualHandle,noLockword=java/lang/invoke/PrimitiveHandle,noLockword=java/lang/invoke/InvokeExactHandle,noLockword=java/lang/invoke/InvokeGenericHandle,noLockword=java/lang/invoke/VarargsCollectorHandle,noLockword=java/lang/invoke/ThunkTuple
+14-Oct-2025 09:42:18.019 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -XX:+EnsureHashed:java/lang/Class,java/lang/Thread
+14-Oct-2025 09:42:18.019 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Xjcl:jclse29
+14-Oct-2025 09:42:18.020 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcom.ibm.oti.vm.bootstrap.library.path=/home/karan/.jdks/semeru-23.0.2/lib/default:/home/karan/.jdks/semeru-23.0.2/lib
+14-Oct-2025 09:42:18.020 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.boot.library.path=/home/karan/.jdks/semeru-23.0.2/lib/default:/home/karan/.jdks/semeru-23.0.2/lib
+14-Oct-2025 09:42:18.021 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.library.path=/home/karan/.jdks/semeru-23.0.2/lib/default:/home/karan/.jdks/semeru-23.0.2/lib:/usr/lib64:/usr/lib
+14-Oct-2025 09:42:18.021 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.home=/home/karan/.jdks/semeru-23.0.2
+14-Oct-2025 09:42:18.023 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Duser.dir=/home/karan/IdeaProjects/youtube/com.spring.orm
+14-Oct-2025 09:42:18.024 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+14-Oct-2025 09:42:18.024 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+14-Oct-2025 09:42:18.025 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+14-Oct-2025 09:42:18.025 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+14-Oct-2025 09:42:18.027 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+14-Oct-2025 09:42:18.027 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/home/karan/apache-tomcat-9.0.110
+14-Oct-2025 09:42:18.028 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/home/karan/IdeaProjects/youtube/com.spring.orm
+14-Oct-2025 09:42:18.028 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/home/karan/IdeaProjects/youtube/com.spring.orm/temp
+14-Oct-2025 09:42:18.029 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/home/karan/IdeaProjects/youtube/com.spring.orm/conf/logging.properties
+14-Oct-2025 09:42:18.030 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+14-Oct-2025 09:42:18.030 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:/snap/intellij-idea-ultimate/668/lib/idea_rt.jar=36989
+14-Oct-2025 09:42:18.031 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+14-Oct-2025 09:42:18.032 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+14-Oct-2025 09:42:18.032 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+14-Oct-2025 09:42:18.033 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.class.path=/home/karan/apache-tomcat-9.0.110/bin/bootstrap.jar:/home/karan/apache-tomcat-9.0.110/bin/tomcat-juli.jar
+14-Oct-2025 09:42:18.033 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.java.command=org.apache.catalina.startup.Bootstrap start
+14-Oct-2025 09:42:18.034 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.java.launcher=SUN_STANDARD
+14-Oct-2025 09:42:18.040 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/home/karan/.jdks/semeru-23.0.2/lib/default:/home/karan/.jdks/semeru-23.0.2/lib:/usr/lib64:/usr/lib]
+14-Oct-2025 09:42:18.814 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+14-Oct-2025 09:42:18.855 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1287] milliseconds
+14-Oct-2025 09:42:18.951 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+14-Oct-2025 09:42:18.952 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.110]
+14-Oct-2025 09:42:18.968 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [/home/karan/IdeaProjects/youtube/com.spring.orm/conf/Catalina/localhost/ROOT.xml]
+14-Oct-2025 09:42:21.313 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+14-Oct-2025 09:42:21.377 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [/home/karan/IdeaProjects/youtube/com.spring.orm/conf/Catalina/localhost/ROOT.xml] has finished in [2,409] ms
+14-Oct-2025 09:42:21.383 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+14-Oct-2025 09:42:21.397 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2540] milliseconds
+14-Oct-2025 10:53:27.353 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+14-Oct-2025 10:53:27.355 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+14-Oct-2025 10:53:27.376 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+14-Oct-2025 10:53:27.391 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
